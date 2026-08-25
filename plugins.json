@@ -1,0 +1,137 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=www.dailymotion.com&sz=%size%",
+        "jarFileSize": 54496,
+        "fileHash": "sha256-69f98a192b9ae7b56966c361c83b531368368235ed86fd91bc743b1027785930",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/carokannxyz/pencurimovie-cloudstream",
+        "fileSize": 12965,
+        "status": 1,
+        "authors": [
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 4,
+        "internalName": "DailymotionProvider",
+        "jarUrl": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/DailymotionProvider.jar",
+        "description": "Watch content from Dailymotion",
+        "url": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/DailymotionProvider.cs3",
+        "name": "DailymotionProvider",
+        "jarHash": "sha256-c02b6078ddb25e6e54871501f86ad27c1dabdfb050dfe7745306cf0f8a832d5d"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+        "jarFileSize": 130049,
+        "fileHash": "sha256-d4a1c30fcdbb473d8f2ed6a3dead4a0d71328876f131d3da27d10bfce99fa4a1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/carokannxyz/pencurimovie-cloudstream",
+        "fileSize": 29423,
+        "status": 1,
+        "authors": [
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 1,
+        "internalName": "InternetArchiveProvider",
+        "jarUrl": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/InternetArchiveProvider.jar",
+        "description": "Watch content from the Internet Archive at archive.org",
+        "url": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/InternetArchiveProvider.cs3",
+        "name": "InternetArchiveProvider",
+        "jarHash": "sha256-82d6e44899b7fd0d217ffd727a93dfcc125220bdf5625cbad39e9e67326f525d"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=invidious.io&sz=%size%",
+        "jarFileSize": 68266,
+        "fileHash": "sha256-1c0b3c39779d8432e7e3cdcd3a677cd83ac44c886fdcf766ca0901b047a0900f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/carokannxyz/pencurimovie-cloudstream",
+        "fileSize": 15288,
+        "status": 1,
+        "authors": [
+            "Cloudburst"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 9,
+        "internalName": "InvidiousProvider",
+        "jarUrl": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/InvidiousProvider.jar",
+        "description": "Watch content from any invidious instance",
+        "url": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/InvidiousProvider.cs3",
+        "name": "InvidiousProvider",
+        "jarHash": "sha256-29d0d65803eab649d6340336317ca71f9eb1b37f256b8d8a3ea513c84e38da20"
+    },
+    {
+        "iconUrl": "https://ww21.pencurimovie.sbs/favicon.ico",
+        "jarFileSize": 34892,
+        "fileHash": "sha256-338116b74b4af608551061cff127dbf878ccd20ba0b861ba6bd4c756274d107f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/carokannxyz/pencurimovie-cloudstream",
+        "fileSize": 10708,
+        "status": 1,
+        "authors": [
+            "seko"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "PencuriMovieProvider",
+        "jarUrl": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/PencuriMovieProvider.jar",
+        "description": "PencuriMovie provider",
+        "url": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/PencuriMovieProvider.cs3",
+        "name": "PencuriMovieProvider",
+        "jarHash": "sha256-3255423ba433e034907efb1196ac38b852ef6cea58ebe2e19c6af1ab537cdd5b"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=twitch.tv&sz=%size%",
+        "jarFileSize": 56997,
+        "fileHash": "sha256-8238bdc298a58077d43d770a0859dfeea1f1dad28792e5117c84ed1f53555e8a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/carokannxyz/pencurimovie-cloudstream",
+        "fileSize": 15239,
+        "status": 1,
+        "authors": [
+            "CranberrySoup"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "TwitchProvider",
+        "jarUrl": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/TwitchProvider.jar",
+        "description": "Watch livestreams from Twitch",
+        "url": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/TwitchProvider.cs3",
+        "name": "TwitchProvider",
+        "jarHash": "sha256-00f575088c4de17bdc3cc108110fb7f48f03d1cc0a8fa22801dd41f3c58cedcf"
+    },
+    {
+        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/3840px-YouTube_full-color_icon_%282017%29.svg.png",
+        "jarFileSize": 46472,
+        "fileHash": "sha256-5f023953c702806587da0cb4ad261eccc295ff39467d6c9871dde21813fa17a8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/carokannxyz/pencurimovie-cloudstream",
+        "fileSize": 13156,
+        "status": 1,
+        "authors": [
+            "KaifTaufiq"
+        ],
+        "tvTypes": [
+            "Other",
+            "Live",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "YoutubeProvider",
+        "jarUrl": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/YoutubeProvider.jar",
+        "description": "Watch Youtube in Cloudstream",
+        "url": "https://raw.githubusercontent.com/carokannxyz/pencurimovie-cloudstream/builds/YoutubeProvider.cs3",
+        "name": "YoutubeProvider",
+        "jarHash": "sha256-1c8b46cb213182162a3cbf66eb3137b3c0a3c5c947e0e906277d1ac6cd7d95f4"
+    }
+]
